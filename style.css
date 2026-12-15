@@ -441,3 +441,11 @@ nav {
   border-radius: 4px;
 }
 /* Main Page Content End */
+
+.footer {
+  text-align: center;
+  color: #9a9a9a;
+  padding: 10px 0 20px;
+  font-size: 13px;
+  margin-top: 10px;
+}
