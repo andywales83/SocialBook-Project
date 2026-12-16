@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile Page - SocialBook</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+    <script
+      src="https://kit.fontawesome.com/5baee9fec7.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <nav>
+      <div class="nav-left">
+        <img src="./images/logo.png" class="logo" />
+        <ul>
+          <li><img src="./images/notification.png" /></li>
+          <li><img src="./images/inbox.png" /></li>
+          <li><img src="./images/video.png" /></li>
+        </ul>
+      </div>
+      <div class="nav-right">
+        <div class="search-box">
+          <img src="images/search.png" />
+          <input
+            type="text"
+            name="search-box"
+            id="search-box"
+            placeholder="Search"
+          />
+        </div>
+        <div class="nav-user-icon online" onclick="settingsMenuToggle()">
+          <img src="./images/profile-pic.png" />
+        </div>
+      </div>
+
+      <!-------------- Settings Menu -------------->
+      <div class="settings-menu">
+        <div id="dark-btn">
+          <span></span>
+        </div>
+
+        <div class="settings-menu-inner">
+          <div class="user-profile">
+            <img src="./images/profile-pic.png" />
+            <div>
+              <p>John Nicholson</p>
+              <a href="#">See Your Profile</a>
+            </div>
+          </div>
+
+          <hr />
+
+          <div class="user-profile">
+            <img src="./images/feedback.png" />
+            <div>
+              <p>Give Feedback</p>
+              <a href="#">Help us to improve</a>
+            </div>
+          </div>
+
+          <hr />
+
+          <div class="settings-links">
+            <img src="./images/setting.png" class="settings-icon" />
+            <a href="#"
+              >Settings & Privacy <img src="./images/arrow.png" width="10px"
+            /></a>
+          </div>
+          <div class="settings-links">
+            <img src="./images/help.png" class="settings-icon" />
+            <a href="#"
+              >Help & Support <img src="./images/arrow.png" width="10px"
+            /></a>
+          </div>
+          <div class="settings-links">
+            <img src="./images/display.png" class="settings-icon" />
+            <a href="#"
+              >Display & Accessibility
+              <img src="./images/arrow.png" width="10px"
+            /></a>
+          </div>
+          <div class="settings-links">
+            <img src="./images/logout.png" class="settings-icon" />
+            <a href="#"
+              >Log Out <img src="./images/arrow.png" width="10px"
+            /></a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!--------------- Profile Page --------------->
+
+    <div class="profile-container">
+      <img src="./images/cover.png" class="cover-img" />
+
+      <div class="profile-details">
+        <div class="pd-left">
+          <div class="pd-row">
+            <img src="images/profile.png" />
+            <div>
+              <h3>Jack Nicholson</h3>
+              <p>120 Friends - 20 mutual</p>
+            </div>
+          </div>
+        </div>
+        <div class="pd-right"></div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <p>Copyright 2021 - SocialBook &copy;</p>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
